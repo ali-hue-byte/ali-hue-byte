@@ -30,8 +30,9 @@
 ### 💭 Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?theme=github_dark&font=serif&quote=To%20be%20a%20hacker%20-%20when%20I%20use%20the%20term%20-%20is%20somebody%20who%20is%20creative%20and%20does%20wonderful%20things.&author=Tim%20Berners-Lee&quote_color=2f81f7&accent_color=2f81f7" alt="Tim Berners-Lee quote" />
 </p>
+
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/ali-hue-byte">ali-hue-byte</a></i></p>
