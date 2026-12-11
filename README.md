@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=A%20computer%20science%20student%20passionate%20about%20cybersecurity%2C%20development%20and%20low-level%20programming." alt="Typing headlines" />
 </p>
 
-### 🚀 About Me
+## 🚀 About Me
 
 Computer Science student passionate about understanding how things work under the hood. Exploring cybersecurity, low-level programming, software development and computer systems.   
 I enjoy solving complex problems, experimenting with new technologies, breaking things to understand them, and building solutions from scratch.  
@@ -16,9 +16,9 @@ Always learning, building and exploring.
 
 🌱 &nbsp;I'm currently learning **Assembly &amp; Web**
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-<h3 align="left">💻 Programming & Development</h3>
+#### 💻 Programming & Development
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -41,7 +41,7 @@ Always learning, building and exploring.
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-<h3 align="left">🛡️ Cybersecurity</h3>
+#### 🛡️ Cybersecurity
 
 <p align="left">
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
@@ -53,7 +53,7 @@ Always learning, building and exploring.
   <img src="https://img.shields.io/badge/OverTheWire-222222?style=for-the-badge&logoColor=white" alt="OverTheWire" />
 </p>
 
-<h3 align="left">⚙️ Systems & Low-Level Programming</h3>
+#### ⚙️ Systems & Low-Level Programming
 
 <p align="left">
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
@@ -64,7 +64,7 @@ Always learning, building and exploring.
 </p>
 
 
-### 🔗 Connect With Me
+## 🔗 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ali-elgueloui-456a65389"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -72,7 +72,7 @@ Always learning, building and exploring.
   <a href="mailto:elguelouiali@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img
@@ -91,8 +91,7 @@ Always learning, building and exploring.
 
 
 
-### 📈 Contribution Graph
-
+## 📈 Contribution Graph
 
 <p align="center">
   <img
@@ -103,12 +102,11 @@ Always learning, building and exploring.
 </p>
 
 
-### 💭 Dev Quote
+## 💭 Dev Quote
 
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?theme=github_dark&font=serif&quote=To%20be%20a%20hacker%20-%20when%20I%20use%20the%20term%20-%20is%20somebody%20who%20is%20creative%20and%20does%20wonderful%20things.&author=Tim%20Berners-Lee&quote_color=2f81f7&accent_color=2f81f7" alt="Tim Berners-Lee quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?type=horizontal&theme=tokyonight&font=serif&quote=To%20be%20a%20hacker%20-%20when%20I%20use%20the%20term%20-%20is%20somebody%20who%20is%20creative%20and%20does%20wonderful%20things.&author=Tim%20Berners-Lee&quote_color=2f81f7&accent_color=2f81f7" alt="Tim Berners-Lee quote" />
 </p>
-
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/ali-hue-byte">ali-hue-byte</a></i></p>
