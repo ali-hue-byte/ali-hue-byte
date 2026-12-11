@@ -9,17 +9,24 @@
 </p>
 
 
+
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165"
+  <img
+    height="165"
     src="https://github-stats-extended.vercel.app/api?username=ali-hue-byte&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
-    alt="GitHub stats" />
-
-  <img height="165"
+    alt="GitHub stats"
+    style="display:inline-block;"
+  />
+  <img
+    height="165"
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali-hue-byte&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
-    alt="Top languages" />
+    alt="Top languages"
+    style="display:inline-block;"
+  />
 </p>
+
 
 
 ### 📈 Contribution Graph
