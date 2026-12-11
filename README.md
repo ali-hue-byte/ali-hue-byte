@@ -83,7 +83,7 @@ Always learning, building and exploring.
   />
   <img
     height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali-hue-byte&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali-hue-byte&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
     alt="Top languages"
     style="display:inline-block;"
   />
