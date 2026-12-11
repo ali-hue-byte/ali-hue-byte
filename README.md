@@ -8,12 +8,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=A%20computer%20science%20student%20passionate%20about%20cybersecurity%2C%20development%20and%20low-level%20programming." alt="Typing headlines" />
 </p>
 
+
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=ali-hue-byte&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=ali-hue-byte&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api?username=ali-hue-byte&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
+    alt="GitHub stats" />
+
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali-hue-byte&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
+    alt="Top languages" />
 </p>
+
 
 ### 📈 Contribution Graph
 
